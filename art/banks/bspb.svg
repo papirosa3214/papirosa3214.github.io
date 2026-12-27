@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84">
+  <circle cx="42" cy="30" r="26" fill="#6b6862"/>
+  <ellipse cx="42" cy="68" rx="34" ry="11.5" fill="#6b6862"/>
+  <rect x="10" y="82" width="64" height="2" rx="1" fill="#6b6862"/>
+  <text x="96" y="60" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="58" font-weight="800" letter-spacing="-1" fill="#6b6862">БСПБ</text>
+</svg>
